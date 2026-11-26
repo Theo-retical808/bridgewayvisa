@@ -3,26 +3,48 @@ import justinePaulBautista from "../assets/Team/JUSTINE PAUL BAUTISTA - CHIEF EX
 import neilAndreyAgaza from "../assets/Team/NEIL ANDREY AGAZA - CHIEF OPERATING OFFICER.webp";
 
 import nicoleGarcia from "../assets/Team/NICOLE GARCIA - HR OFFICER.webp";
-import marjorieLuminario from "../assets/Team/MARJORIE LUMINARIO - ACCOUNTING OFFICER.webp";
 import kristelJoyLo from "../assets/Team/KRISTEL JOY LO - RECRUITMENT SPECIALIST.webp";
 import patriciaIsabelleDeRojas from "../assets/Team/PATRICIA ISABELLE DE ROJAS - MARKETING SPECIALIST.webp";
+import jcOcampo from "../assets/Team/JC OCAMPO - ACCOUNTING OFFICER.webp";
+import nicoleLabto from "../assets/Team/NICOLE LABTO - FINANCE ASSOCIATE.webp";
+import michaelNatada from "../assets/Team/MICHAEL NATADA - MARKETING GENERALIST.webp";
 
 import keithAndrewPonce from "../assets/Team/KEITH ANDREW PONCE - VISA CASE OFFICER.webp";
+import johnMichaelLumboy from "../assets/Team/JOHN MICHAEL LUMBOY - VISA CASE OFFICER.webp";
 
-import erikaAlfornon from "../assets/Team/ERIKA ALFORNON - VISA CONSULTANT (TEAM ACCOUNTABILITY).webp";
-import melbeMaeNiez from "../assets/Team/MELBE MAE NIEZ -  VISA CONSULTANT (TEAM ACCOUNTABILITY).webp";
+import erikaAlfornon from "../assets/Team/ERIKA ALFORNON - VISA SPECIALIST (TEAM DEDICATION).webp";
 import hannahArenza from "../assets/Team/HANNAH ARENZA - VISA SPECIALIST (TEAM ACCOUNTABILITY).webp";
 import kateYamoway from "../assets/Team/KATE YAMOWAY - VISA CONSULTANT (TEAM ACCOUNTABILITY).webp";
+import daisireeCarlos from "../assets/Team/DAISIREE CARLOS - VISA CONSULTANT (TEAM ACCOUNTABILITY).webp";
+import neriChrisButanas from "../assets/Team/NERI CHRIS BUTANAS - VISA CONSULTANT (TEAM ACCOUNTABILITY).webp";
 
-import biancaSantolorin from "../assets/Team/BIANCA SANTOLORIN - VISA CONSULTANT (TEAM EXCELLENCE).webp";
 import juliaMarieVentayen from "../assets/Team/JULIA MARIE VENTAYEN - VISA CONSULTANT (TEAM EXCELLENCE).webp";
 import kierstineCleoBernaldo from "../assets/Team/KIERSTINE CLEO BERNALDO - VISA CONSULTANT (TEAM EXCELLENCE).webp";
 import jemimahSelidio from "../assets/Team/JEMIMAH SELIDIO - VISA SPECIALIST (TEAM EXCELLENCE).webp";
+import airaMarieNilay from "../assets/Team/AIRA MARIE NILAY - VISA CONSULTANT (TEAM EXCELLENCE).webp";
 
-import daniellaTan from "../assets/Team/DANIELLA TAN - VISA CONSULTANT (TEAM INTEGRITY).webp";
+import daniellaTan from "../assets/Team/DANIELLA TAN - VISA CASE OFFICER.webp";
 import jessicaBracia from "../assets/Team/JESSICA BRACIA - VISA CONSULTANT (TEAM INTEGRITY).webp";
 import jannileBaculi from "../assets/Team/JANNILE BACULI - VISA SPECIALIST (TEAM INTEGRITY).webp";
 import jasperBalgos from "../assets/Team/JASPER BALGOS - VISA CONSULTANT (TEAM INTEGRITY).webp";
+import maryGraceSantos from "../assets/Team/MARY GRACE SANTOS - VISA CONSULTANT (TEAM INTEGRITY).webp";
+import mickaelaHerrera from "../assets/Team/MICKAELA HERRERA - VISA CONSULTANT (TEAM INTEGRITY).webp";
+import rexonLauzon from "../assets/Team/REXON LAUZON - VISA CONSULTANT (TEAM INTEGRITY).webp";
+
+import katherineComaling from "../assets/Team/KATHERINE COMALING - VISA CONSULTANT (TEAM RESILIENCE).webp";
+import kenFrancisco from "../assets/Team/KEN FRANCISCO - VISA CONSULTANT (TEAM RESILIENCE).webp";
+import lhoyshRepuela from "../assets/Team/LHOYSH REPUELA - VISA SPECIALIST (TEAM RESILIENCE).webp";
+
+import kiraDelosReyes from "../assets/Team/KIRA DELOS REYES - VISA CONSULTANT (TEAM RESPECT).webp";
+import peviSanPedro from "../assets/Team/PEVI SAN PEDRO - VISA CONSULTANT (TEAM RESPECT).webp";
+import ricaTolda from "../assets/Team/RICA TOLDA - VISA SPECIALIST (TEAM RESPECT).webp";
+
+import graceHombrebueno from "../assets/Team/GRACE HOMBREBUENO - VISA CONSULTANT (TEAM DEDICATION).webp";
+import rachelDaniel from "../assets/Team/RACHEL DANIEL - VISA CONSULTANT (TEAM DEDICATION).webp";
+
+import abigailMesiona from "../assets/Team/ABIGAIL MESIONA - VISA CONSULTANT (TEAM UNITY).webp";
+import ellaMaeGuzman from "../assets/Team/ELLA MAE GUZMAN - VISA CONSULTANT (TEAM UNITY).webp";
+import rovigenVillar from "../assets/Team/ROVIGEN VILLAR - VISA SPECIALIST (TEAM UNITY).webp";
 
 interface TeamMember {
   name: string;
@@ -54,11 +76,6 @@ const teamMembers: TeamMember[] = [
     image: nicoleGarcia,
   },
   {
-    name: "Marjorie Luminario",
-    role: "Accounting Officer",
-    image: marjorieLuminario,
-  },
-  {
     name: "Kristel Joy Lo",
     role: "Recruitment Specialist",
     image: kristelJoyLo,
@@ -68,6 +85,21 @@ const teamMembers: TeamMember[] = [
     role: "Marketing Specialist",
     image: patriciaIsabelleDeRojas,
   },
+  {
+    name: "JC Ocampo",
+    role: "Accounting Officer",
+    image: jcOcampo,
+  },
+  {
+    name: "Nicole Labto",
+    role: "Finance Associate",
+    image: nicoleLabto,
+  },
+  {
+    name: "Michael Natada",
+    role: "Marketing Generalist",
+    image: michaelNatada,
+  },
 
   // Visa Operations
   {
@@ -75,20 +107,18 @@ const teamMembers: TeamMember[] = [
     role: "Visa Case Officer",
     image: keithAndrewPonce,
   },
+  {
+    name: "John Michael Lumboy",
+    role: "Visa Case Officer",
+    image: johnMichaelLumboy,
+  },
+  {
+    name: "Daniella Tan",
+    role: "Visa Case Officer",
+    image: daniellaTan,
+  },
 
   // Team Accountability
-  {
-    name: "Erika Alfornon",
-    role: "Visa Consultant",
-    team: "Team Accountability",
-    image: erikaAlfornon,
-  },
-  {
-    name: "Melbe Mae Niez",
-    role: "Visa Consultant",
-    team: "Team Accountability",
-    image: melbeMaeNiez,
-  },
   {
     name: "Kate Yamoway",
     role: "Visa Consultant",
@@ -101,14 +131,20 @@ const teamMembers: TeamMember[] = [
     team: "Team Accountability",
     image: hannahArenza,
   },
+  {
+    name: "Daisiree Carlos",
+    role: "Visa Consultant",
+    team: "Team Accountability",
+    image: daisireeCarlos,
+  },
+  {
+    name: "Neri Chris Butanas",
+    role: "Visa Consultant",
+    team: "Team Accountability",
+    image: neriChrisButanas,
+  },
 
   // Team Excellence
-  {
-    name: "Bianca Santolorin",
-    role: "Visa Consultant",
-    team: "Team Excellence",
-    image: biancaSantolorin,
-  },
   {
     name: "Julia Marie Ventayen",
     role: "Visa Consultant",
@@ -127,14 +163,14 @@ const teamMembers: TeamMember[] = [
     team: "Team Excellence",
     image: jemimahSelidio,
   },
+  {
+    name: "Aira Marie Nilay",
+    role: "Visa Consultant",
+    team: "Team Excellence",
+    image: airaMarieNilay,
+  },
 
   // Team Integrity
-  {
-    name: "Daniella Tan",
-    role: "Visa Consultant",
-    team: "Team Integrity",
-    image: daniellaTan,
-  },
   {
     name: "Jessica Bracia",
     role: "Visa Consultant",
@@ -152,6 +188,104 @@ const teamMembers: TeamMember[] = [
     role: "Visa Consultant",
     team: "Team Integrity",
     image: jasperBalgos,
+  },
+  {
+    name: "Mary Grace Santos",
+    role: "Visa Consultant",
+    team: "Team Integrity",
+    image: maryGraceSantos,
+  },
+  {
+    name: "Mickaela Herrera",
+    role: "Visa Consultant",
+    team: "Team Integrity",
+    image: mickaelaHerrera,
+  },
+  {
+    name: "Rexon Lauzon",
+    role: "Visa Consultant",
+    team: "Team Integrity",
+    image: rexonLauzon,
+  },
+
+  // Team Resilience
+  {
+    name: "Katherine Comaling",
+    role: "Visa Consultant",
+    team: "Team Resilience",
+    image: katherineComaling,
+  },
+  {
+    name: "Ken Francisco",
+    role: "Visa Consultant",
+    team: "Team Resilience",
+    image: kenFrancisco,
+  },
+  {
+    name: "Lhoysh Repuela",
+    role: "Visa Specialist",
+    team: "Team Resilience",
+    image: lhoyshRepuela,
+  },
+
+  // Team Respect
+  {
+    name: "Kira Delos Reyes",
+    role: "Visa Consultant",
+    team: "Team Respect",
+    image: kiraDelosReyes,
+  },
+  {
+    name: "Pevi San Pedro",
+    role: "Visa Consultant",
+    team: "Team Respect",
+    image: peviSanPedro,
+  },
+  {
+    name: "Rica Tolda",
+    role: "Visa Specialist",
+    team: "Team Respect",
+    image: ricaTolda,
+  },
+
+  // Team Dedication
+  {
+    name: "Erika Alfornon",
+    role: "Visa Specialist",
+    team: "Team Dedication",
+    image: erikaAlfornon,
+  },
+  {
+    name: "Grace Hombrebueno",
+    role: "Visa Consultant",
+    team: "Team Dedication",
+    image: graceHombrebueno,
+  },
+  {
+    name: "Rachel Daniel",
+    role: "Visa Consultant",
+    team: "Team Dedication",
+    image: rachelDaniel,
+  },
+
+  // Team Unity
+  {
+    name: "Abigail Mesiona",
+    role: "Visa Consultant",
+    team: "Team Unity",
+    image: abigailMesiona,
+  },
+  {
+    name: "Ella Mae Guzman",
+    role: "Visa Consultant",
+    team: "Team Unity",
+    image: ellaMaeGuzman,
+  },
+  {
+    name: "Rovigen Villar",
+    role: "Visa Specialist",
+    team: "Team Unity",
+    image: rovigenVillar,
   },
 ];
 
