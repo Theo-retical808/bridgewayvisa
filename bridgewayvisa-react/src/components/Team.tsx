@@ -9,7 +9,6 @@ import jcOcampo from "../assets/Team/JC OCAMPO - ACCOUNTING OFFICER.webp";
 import nicoleLabto from "../assets/Team/NICOLE LABTO - FINANCE ASSOCIATE.webp";
 import michaelNatada from "../assets/Team/MICHAEL NATADA - MARKETING GENERALIST.webp";
 
-import keithAndrewPonce from "../assets/Team/KEITH ANDREW PONCE - VISA CASE OFFICER.webp";
 import johnMichaelLumboy from "../assets/Team/JOHN MICHAEL LUMBOY - VISA CASE OFFICER.webp";
 
 import erikaAlfornon from "../assets/Team/ERIKA ALFORNON - VISA SPECIALIST (TEAM DEDICATION).webp";
@@ -24,7 +23,6 @@ import jemimahSelidio from "../assets/Team/JEMIMAH SELIDIO - VISA SPECIALIST (TE
 import airaMarieNilay from "../assets/Team/AIRA MARIE NILAY - VISA CONSULTANT (TEAM EXCELLENCE).webp";
 
 import daniellaTan from "../assets/Team/DANIELLA TAN - VISA CASE OFFICER.webp";
-import jessicaBracia from "../assets/Team/JESSICA BRACIA - VISA CONSULTANT (TEAM INTEGRITY).webp";
 import jannileBaculi from "../assets/Team/JANNILE BACULI - VISA SPECIALIST (TEAM INTEGRITY).webp";
 import jasperBalgos from "../assets/Team/JASPER BALGOS - VISA CONSULTANT (TEAM INTEGRITY).webp";
 import maryGraceSantos from "../assets/Team/MARY GRACE SANTOS - VISA CONSULTANT (TEAM INTEGRITY).webp";
@@ -77,7 +75,7 @@ const teamMembers: TeamMember[] = [
   },
   {
     name: "Kristel Joy Lo",
-    role: "Recruitment Specialist",
+    role: "HR Specialist",
     image: kristelJoyLo,
   },
   {
@@ -103,11 +101,6 @@ const teamMembers: TeamMember[] = [
 
   // Visa Operations
   {
-    name: "Keith Andrew Ponce",
-    role: "Visa Case Officer",
-    image: keithAndrewPonce,
-  },
-  {
     name: "John Michael Lumboy",
     role: "Visa Case Officer",
     image: johnMichaelLumboy,
@@ -122,7 +115,7 @@ const teamMembers: TeamMember[] = [
   {
     name: "Kate Yamoway",
     role: "Visa Consultant",
-    team: "Team Accountability",
+    team: "Team Dedication",
     image: kateYamoway,
   },
   {
@@ -171,12 +164,6 @@ const teamMembers: TeamMember[] = [
   },
 
   // Team Integrity
-  {
-    name: "Jessica Bracia",
-    role: "Visa Consultant",
-    team: "Team Integrity",
-    image: jessicaBracia,
-  },
   {
     name: "Jannile Baculi",
     role: "Visa Specialist",

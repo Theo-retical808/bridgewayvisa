@@ -38,7 +38,7 @@ export default function Navbar() {
               <div className="absolute inset-0 rounded-full shadow-[0_0_15px_rgba(220,38,38,0.4)] transition-all group-hover:shadow-[0_0_20px_rgba(220,38,38,0.6)]" />
             </div>
             <div className="flex flex-col">
-              <span className="font-bold text-white leading-tight tracking-tight text-sm sm:text-lg md:text-xl">
+              <span className="font-bold text-white leading-tight tracking-tight text-sm sm:text-lg md:text-xl whitespace-nowrap">
                 Bridgeway Visa
               </span>
               <span className="text-[10px] uppercase tracking-[0.15em] text-red-500 font-bold hidden sm:block">
@@ -47,7 +47,7 @@ export default function Navbar() {
             </div>
           </a>
 
-          <div className="hidden md:flex items-center space-x-1">
+          <div className="hidden xl:flex items-center space-x-1">
             {navLinks.map((link) => (
               <a
                 key={link.href}
@@ -65,7 +65,7 @@ export default function Navbar() {
             </a>
           </div>
 
-          <div className="md:hidden">
+          <div className="xl:hidden">
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
               className="text-white p-2 rounded-lg hover:bg-white/10 transition-colors"
@@ -90,7 +90,7 @@ export default function Navbar() {
       </div>
 
       {mobileOpen && (
-        <div className="md:hidden bg-black/95 backdrop-blur-xl border-t border-white/10 max-h-[calc(100vh-5rem)] overflow-y-auto">
+        <div className="xl:hidden bg-black/95 backdrop-blur-xl border-t border-white/10 max-h-[calc(100vh-5rem)] overflow-y-auto">
           <div className="px-4 py-6 space-y-2">
             {navLinks.map((link) => (
               <a
