@@ -13,7 +13,7 @@ import johnMichaelLumboy from "../assets/Team/JOHN MICHAEL LUMBOY - VISA CASE OF
 
 import erikaAlfornon from "../assets/Team/ERIKA ALFORNON - VISA SPECIALIST (TEAM DEDICATION).webp";
 import hannahArenza from "../assets/Team/HANNAH ARENZA - VISA SPECIALIST (TEAM ACCOUNTABILITY).webp";
-import kateYamoway from "../assets/Team/KATE YAMOWAY - VISA CONSULTANT (TEAM ACCOUNTABILITY).webp";
+import kateYamoway from "../assets/Team/KATE YAMOWAY - VISA CONSULTANT (TEAM DEDICATION).webp";
 import daisireeCarlos from "../assets/Team/DAISIREE CARLOS - VISA CONSULTANT (TEAM ACCOUNTABILITY).webp";
 import neriChrisButanas from "../assets/Team/NERI CHRIS BUTANAS - VISA CONSULTANT (TEAM ACCOUNTABILITY).webp";
 
@@ -113,53 +113,40 @@ const teamMembers: TeamMember[] = [
 
   // Team Accountability
   {
-    name: "Kate Yamoway",
-    role: "Visa Consultant",
-    team: "Team Dedication",
-    image: kateYamoway,
-  },
-  {
     name: "Hannah Arenza",
     role: "Visa Specialist",
-    team: "Team Accountability",
     image: hannahArenza,
   },
   {
     name: "Daisiree Carlos",
-    role: "Visa Consultant",
-    team: "Team Accountability",
+    role: "Visa Specialist",
     image: daisireeCarlos,
   },
   {
     name: "Neri Chris Butanas",
-    role: "Visa Consultant",
-    team: "Team Accountability",
+    role: "Visa Specialist",
     image: neriChrisButanas,
   },
 
   // Team Excellence
   {
     name: "Julia Marie Ventayen",
-    role: "Visa Consultant",
-    team: "Team Excellence",
+    role: "Visa Specialist",
     image: juliaMarieVentayen,
   },
   {
     name: "Kierstine Cleo Bernaldo",
-    role: "Visa Consultant",
-    team: "Team Excellence",
+    role: "Visa Specialist",
     image: kierstineCleoBernaldo,
   },
   {
     name: "Jemimah Selidio",
     role: "Visa Specialist",
-    team: "Team Excellence",
     image: jemimahSelidio,
   },
   {
     name: "Aira Marie Nilay",
-    role: "Visa Consultant",
-    team: "Team Excellence",
+    role: "Visa Specialist",
     image: airaMarieNilay,
   },
 
@@ -167,111 +154,99 @@ const teamMembers: TeamMember[] = [
   {
     name: "Jannile Baculi",
     role: "Visa Specialist",
-    team: "Team Integrity",
     image: jannileBaculi,
   },
   {
     name: "Jasper Balgos",
-    role: "Visa Consultant",
-    team: "Team Integrity",
+    role: "Visa Specialist",
     image: jasperBalgos,
   },
   {
     name: "Mary Grace Santos",
-    role: "Visa Consultant",
-    team: "Team Integrity",
+    role: "Visa Specialist",
     image: maryGraceSantos,
   },
   {
     name: "Mickaela Herrera",
-    role: "Visa Consultant",
-    team: "Team Integrity",
+    role: "Visa Specialist",
     image: mickaelaHerrera,
   },
   {
     name: "Rexon Lauzon",
-    role: "Visa Consultant",
-    team: "Team Integrity",
+    role: "Visa Specialist",
     image: rexonLauzon,
   },
 
   // Team Resilience
   {
     name: "Katherine Comaling",
-    role: "Visa Consultant",
-    team: "Team Resilience",
+    role: "Visa Specialist",
     image: katherineComaling,
   },
   {
     name: "Ken Francisco",
-    role: "Visa Consultant",
-    team: "Team Resilience",
+    role: "Visa Specialist",
     image: kenFrancisco,
   },
   {
     name: "Lhoysh Repuela",
     role: "Visa Specialist",
-    team: "Team Resilience",
     image: lhoyshRepuela,
   },
 
   // Team Respect
   {
     name: "Kira Delos Reyes",
-    role: "Visa Consultant",
-    team: "Team Respect",
+    role: "Visa Specialist",
     image: kiraDelosReyes,
   },
   {
     name: "Pevi San Pedro",
-    role: "Visa Consultant",
-    team: "Team Respect",
+    role: "Visa Specialist",
     image: peviSanPedro,
   },
   {
     name: "Rica Tolda",
     role: "Visa Specialist",
-    team: "Team Respect",
     image: ricaTolda,
   },
 
   // Team Dedication
   {
+    name: "Kate Yamoway",
+    role: "Visa Specialist",
+    image: kateYamoway,
+  },
+  {
     name: "Erika Alfornon",
     role: "Visa Specialist",
-    team: "Team Dedication",
     image: erikaAlfornon,
   },
   {
     name: "Grace Hombrebueno",
-    role: "Visa Consultant",
-    team: "Team Dedication",
+    role: "Visa Specialist",
     image: graceHombrebueno,
   },
   {
     name: "Rachel Daniel",
-    role: "Visa Consultant",
-    team: "Team Dedication",
+    role: "Visa Specialist",
     image: rachelDaniel,
   },
 
   // Team Unity
   {
     name: "Abigail Mesiona",
-    role: "Visa Consultant",
-    team: "Team Unity",
+    role: "Visa Specialist",
     image: abigailMesiona,
   },
   {
     name: "Ella Mae Guzman",
-    role: "Visa Consultant",
-    team: "Team Unity",
+    role: "Visa Specialist",
     image: ellaMaeGuzman,
   },
   {
     name: "Rovigen Villar",
     role: "Visa Specialist",
-    team: "Team Unity",
     image: rovigenVillar,
   },
 ];
@@ -292,7 +267,7 @@ export default function Team() {
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-zinc-800/20 rounded-full blur-[120px] pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-col items-center relative z-10">
-          <h2 className="text-3xl md:text-4xl font-bold text-red-700 text-center mb-2 tracking-wide pb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-red-700 text-center mb-8 md:mb-12 tracking-wide">
             Meet Our Dedicated Team
           </h2>
 
@@ -323,11 +298,6 @@ export default function Team() {
                     >
                       {member.role}
                     </p>
-                    {member.team && (
-                      <p className="text-zinc-500 text-[11px] mt-0.5">
-                        {member.team}
-                      </p>
-                    )}
                   </div>
                 </div>
               ))}

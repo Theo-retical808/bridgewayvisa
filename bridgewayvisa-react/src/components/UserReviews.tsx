@@ -250,7 +250,7 @@ export default function UserReviews() {
       <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-zinc-800/20 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-col items-center">
-        <h2 className="text-3xl md:text-4xl font-bold text-red-700 text-center mb-4 tracking-wide">
+        <h2 className="text-3xl md:text-4xl font-bold text-red-700 text-center mb-8 md:mb-12 tracking-wide">
           Testimonials
         </h2>
 
@@ -358,7 +358,7 @@ export default function UserReviews() {
 
         {/* Counter */}
         <div className="flex justify-center items-center mt-8">
-          <div className="bg-zinc-900/60 border border-white/5 backdrop-blur-md px-5 py-2 rounded-full font-mono text-xs md:text-sm font-semibold tracking-widest flex items-center gap-2 text-zinc-500 shadow-xl">
+          <div className="bg-zinc-900/60 border border-white/5 backdrop-blur-md px-5 py-2 rounded-full text-xs md:text-sm font-semibold tracking-widest flex items-center gap-2 text-zinc-500 shadow-xl">
             <span className="text-red-500 font-bold">
               {String(activeIndex + 1).padStart(2, "0")}
             </span>

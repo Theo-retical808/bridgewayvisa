@@ -12,8 +12,8 @@ export default function OfficeLocation() {
           Our Office Locations
         </h2>
 
-        {/* Updated grid layout to hold both locations side-by-side on larger screens */}
-        <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-8 px-4 md:px-12 relative z-10 max-w-6xl">
+        {/* Updated grid layout to hold three locations side-by-side on larger screens */}
+        <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-4 md:px-12 relative z-10 max-w-7xl">
           {/* Head Office - Manila */}
           <div className="w-full bg-zinc-900/50 border border-zinc-800 rounded-2xl overflow-hidden backdrop-blur-sm flex flex-col justify-between shadow-2xl">
             <div>
@@ -67,6 +67,34 @@ export default function OfficeLocation() {
                 <p className="text-zinc-400 text-sm md:text-base leading-relaxed mb-4">
                   Copenhagen East Residences Compound, AC Cortes Avenue, Mandaue
                   City, Cebu, Philippines.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Davao Branch */}
+          <div className="w-full bg-zinc-900/50 border border-zinc-800 rounded-2xl overflow-hidden backdrop-blur-sm flex flex-col justify-between shadow-2xl">
+            <div>
+              <div className="w-full aspect-video bg-zinc-950 relative">
+                <iframe
+                  className="w-full h-full"
+                  src="https://www.youtube.com/embed/TAkVROLHKhw"
+                  title="Bridgeway Visa Travel Corporation Davao Branch Location"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                />
+              </div>
+              <div className="p-6 md:p-8">
+                <div className="flex items-center gap-2 mb-3">
+                  <span className="px-2.5 py-1 text-xs font-semibold bg-zinc-900 text-zinc-400 rounded-md border border-zinc-800/30">
+                    Davao Branch
+                  </span>
+                </div>
+                <h3 className="text-xl md:text-2xl font-bold text-white mb-2">
+                  Davao Branch Office
+                </h3>
+                <p className="text-zinc-400 text-sm md:text-base leading-relaxed mb-4">
+                  Room 312, 3rd Floor, Central Plaza-I Building, J.P. Laurel Avenue, Davao City, Philippines.
                 </p>
               </div>
             </div>

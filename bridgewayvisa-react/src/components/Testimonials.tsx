@@ -74,7 +74,7 @@ export default function Testimonials() {
       <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-zinc-800/20 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-col items-center">
-        <h2 className="text-3xl md:text-4xl font-bold text-red-700 text-center mb-4 tracking-wide">
+        <h2 className="text-3xl md:text-4xl font-bold text-red-700 text-center mb-8 md:mb-12 tracking-wide">
           Testimonials
         </h2>
 
@@ -106,7 +106,7 @@ export default function Testimonials() {
                 <div
                   className={`w-full h-full bg-zinc-900/70 border rounded-3xl overflow-hidden flex flex-col relative shadow-xl ${activeIndex === idx ? "border-red-900/20 shadow-[0_25px_50px_-12px_rgba(185,28,28,0.25)]" : "border-white/5"}`}
                 >
-                  <div className="w-full h-[70%] bg-black relative">
+                  <div className="w-full h-[85%] bg-black relative">
                     <iframe
                       src={`https://www.youtube.com/embed/${video.videoId}`}
                       title={video.title}
@@ -115,14 +115,7 @@ export default function Testimonials() {
                       allowFullScreen
                     />
                   </div>
-                  <div className="w-full h-[30%] p-5 md:p-6 bg-gradient-to-t from-zinc-950 via-zinc-950/95 to-zinc-950/90 flex flex-col justify-center">
-                    <h3 className="text-lg md:text-xl font-bold text-white mb-1">
-                      {video.title}
-                    </h3>
-                    <p className="text-zinc-300 text-xs md:text-sm">
-                      {video.description}
-                    </p>
-                  </div>
+                  <div className="w-full h-[15%] p-3 md:p-4 bg-gradient-to-t from-zinc-950 via-zinc-950/95 to-zinc-950/90" />
                 </div>
               </SwiperSlide>
             ))}
@@ -172,7 +165,7 @@ export default function Testimonials() {
         </div>
 
         {/* Pagination */}
-        <div className="bg-zinc-900/60 border border-white/5 backdrop-blur-md px-5 py-2 rounded-full font-mono text-sm font-semibold tracking-widest flex items-center gap-2 text-zinc-500 shadow-xl mt-8">
+        <div className="bg-zinc-900/60 border border-white/5 backdrop-blur-md px-5 py-2 rounded-full text-sm font-semibold tracking-widest flex items-center gap-2 text-zinc-500 shadow-xl mt-8">
           <span className="text-red-500 font-bold">
             {String(activeIndex + 1).padStart(2, "0")}
           </span>
