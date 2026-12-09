@@ -2,6 +2,7 @@ import Navbar from "./components/Navbar";
 import About from "./components/About";
 import MainOffice from "./components/MainOffice";
 import CebuOffice from "./components/CebuOffice";
+import DavaoOffice from "./components/DavaoOffice";
 import OfficeLocation from "./components/OfficeLocation";
 import Services from "./components/Services";
 import FeaturedPrograms from "./components/FeaturedPrograms";
@@ -24,6 +25,8 @@ export default function App() {
       <MainOffice />
       <SectionDivider />
       <CebuOffice />
+      <SectionDivider />
+      <DavaoOffice />
       <SectionDivider />
       <OfficeLocation />
       <SectionDivider />

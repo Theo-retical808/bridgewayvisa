@@ -109,7 +109,6 @@ export default function Testimonials() {
                   <div className="w-full h-[85%] bg-black relative">
                     <iframe
                       src={`https://www.youtube.com/embed/${video.videoId}`}
-                      title={video.title}
                       className="w-full h-full border-0"
                       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                       allowFullScreen

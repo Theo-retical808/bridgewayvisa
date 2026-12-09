@@ -5,7 +5,7 @@ const locations = {
     address:
       "GM Floor, MC Premiere Building, Balintawak, EDSA, Quezon City, Philippines, 1181",
     mapSrc:
-      "https://www.google.com/maps?q=14.65755,121.02107&output=embed&z=16",
+      "https://www.google.com/maps?q=MC+Premiere+Building,+Balintawak,+EDSA,+Quezon+City&output=embed&z=16",
     fbLink:
       "https://www.facebook.com/people/Bridgeway-Visa-Travel-Corporation/61570211881355/",
   },
@@ -13,15 +13,23 @@ const locations = {
     address:
       "Copenhagen East Residences Building, A.C.Cortes Avenue, Cambaro, Mandaue City, Philippines, 6014",
     mapSrc:
-      "https://www.google.com/maps?q=10.328364,123.951568&output=embed&z=16",
+      "https://www.google.com/maps?q=Copenhagen+East+Residences,+A.C.+Cortes+Avenue,+Mandaue+City&output=embed&z=16",
     fbLink: "https://www.facebook.com/share/16uLpWc4GJ/?mibextid=wwXIfr",
+  },
+  davao: {
+    address:
+      "3rd Floor, Unit 312, Central Plaza 1 Building, J.P. Laurel Avenue, Davao City, Philippines, 8000",
+    mapSrc:
+      "https://www.google.com/maps?q=Central+Plaza+1+Building,+J.P.+Laurel+Avenue,+Davao+City&output=embed&z=16",
+    fbLink:
+      "https://www.facebook.com/people/Bridgeway-Visa-Travel-Corporation/61570211881355/",
   },
 };
 
 export default function Contact() {
-  const [activeLocation, setActiveLocation] = useState<"manila" | "cebu">(
-    "manila",
-  );
+  const [activeLocation, setActiveLocation] = useState<
+    "manila" | "cebu" | "davao"
+  >("manila");
   const loc = locations[activeLocation];
 
   return (
@@ -80,18 +88,24 @@ export default function Contact() {
             </h3>
 
             {/* Location Toggle */}
-            <div className="flex space-x-2 mb-8">
+            <div className="grid grid-cols-3 gap-2 mb-8">
               <button
                 onClick={() => setActiveLocation("manila")}
-                className={`flex-1 py-2 px-4 rounded-lg font-bold text-xs uppercase tracking-wider transition-all ${activeLocation === "manila" ? "bg-red-700 text-white shadow-lg" : "bg-zinc-800 text-zinc-400 hover:bg-zinc-700 hover:text-zinc-200"}`}
+                className={`py-2 px-2 rounded-lg font-bold text-[10px] sm:text-xs uppercase tracking-wider transition-all ${activeLocation === "manila" ? "bg-red-700 text-white shadow-lg" : "bg-zinc-800 text-zinc-400 hover:bg-zinc-700 hover:text-zinc-200"}`}
               >
                 Head Office (QC)
               </button>
               <button
                 onClick={() => setActiveLocation("cebu")}
-                className={`flex-1 py-2 px-4 rounded-lg font-bold text-xs uppercase tracking-wider transition-all ${activeLocation === "cebu" ? "bg-red-700 text-white shadow-lg" : "bg-zinc-800 text-zinc-400 hover:bg-zinc-700 hover:text-zinc-200"}`}
+                className={`py-2 px-2 rounded-lg font-bold text-[10px] sm:text-xs uppercase tracking-wider transition-all ${activeLocation === "cebu" ? "bg-red-700 text-white shadow-lg" : "bg-zinc-800 text-zinc-400 hover:bg-zinc-700 hover:text-zinc-200"}`}
               >
                 Cebu Branch
+              </button>
+              <button
+                onClick={() => setActiveLocation("davao")}
+                className={`py-2 px-2 rounded-lg font-bold text-[10px] sm:text-xs uppercase tracking-wider transition-all ${activeLocation === "davao" ? "bg-red-700 text-white shadow-lg" : "bg-zinc-800 text-zinc-400 hover:bg-zinc-700 hover:text-zinc-200"}`}
+              >
+                Davao Branch
               </button>
             </div>
 

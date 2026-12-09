@@ -13,6 +13,18 @@ const navLinks = [
   { href: "#payment", label: "Payment" },
 ];
 
+const submenus: Record<string, { href: string; label: string }[]> = {
+  "#office": [
+    { href: "#office", label: "Main Office" },
+    { href: "#cebu-office", label: "Cebu Branch" },
+    { href: "#davao-office", label: "Davao Branch" },
+  ],
+  "#testimonial": [
+    { href: "#testimonial", label: "Video Testimonials" },
+    { href: "#user-reviews-testimonial", label: "Photo Testimonials" },
+  ],
+};
+
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -48,15 +60,50 @@ export default function Navbar() {
           </a>
 
           <div className="hidden xl:flex items-center space-x-1">
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="px-3 py-2 text-sm font-medium text-gray-300 hover:text-white hover:bg-white/10 rounded-md transition-all"
-              >
-                {link.label}
-              </a>
-            ))}
+            {navLinks.map((link) => {
+              const items = submenus[link.href];
+              return items ? (
+                <div key={link.href} className="relative group">
+                  <button className="flex items-center gap-1 px-3 py-2 text-sm font-medium text-gray-300 hover:text-white hover:bg-white/10 rounded-md transition-all">
+                    {link.label}
+                    <svg
+                      className="w-3 h-3 transition-transform group-hover:rotate-180"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M19 9l-7 7-7-7"
+                      />
+                    </svg>
+                  </button>
+                  <div className="absolute left-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all">
+                    <div className="w-44 bg-zinc-900 border border-white/10 rounded-xl shadow-2xl py-2">
+                      {items.map((item) => (
+                        <a
+                          key={item.href}
+                          href={item.href}
+                          className="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-red-700/30 transition-colors"
+                        >
+                          {item.label}
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              ) : (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  className="px-3 py-2 text-sm font-medium text-gray-300 hover:text-white hover:bg-white/10 rounded-md transition-all"
+                >
+                  {link.label}
+                </a>
+              );
+            })}
             <a
               href="#contact"
               className="ml-2 bg-red-700 hover:bg-red-800 text-white px-5 py-2 rounded-full text-sm font-bold transition-all transform hover:scale-105 shadow-lg shadow-red-900/20"
@@ -92,16 +139,35 @@ export default function Navbar() {
       {mobileOpen && (
         <div className="xl:hidden bg-black/95 backdrop-blur-xl border-t border-white/10 max-h-[calc(100vh-5rem)] overflow-y-auto">
           <div className="px-4 py-6 space-y-2">
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                onClick={handleClick}
-                className="block px-4 py-3 text-base font-medium text-gray-300 hover:text-white hover:bg-red-700/20 rounded-xl transition-all"
-              >
-                {link.label}
-              </a>
-            ))}
+            {navLinks.map((link) => {
+              const items = submenus[link.href];
+              return items ? (
+                <div key={link.href} className="space-y-2">
+                  <span className="block px-4 pt-3 text-xs font-bold uppercase tracking-widest text-red-500">
+                    {link.label}
+                  </span>
+                  {items.map((item) => (
+                    <a
+                      key={item.href}
+                      href={item.href}
+                      onClick={handleClick}
+                      className="block px-8 py-3 text-base font-medium text-gray-300 hover:text-white hover:bg-red-700/20 rounded-xl transition-all"
+                    >
+                      {item.label}
+                    </a>
+                  ))}
+                </div>
+              ) : (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  onClick={handleClick}
+                  className="block px-4 py-3 text-base font-medium text-gray-300 hover:text-white hover:bg-red-700/20 rounded-xl transition-all"
+                >
+                  {link.label}
+                </a>
+              );
+            })}
             <a
               href="#contact"
               onClick={handleClick}

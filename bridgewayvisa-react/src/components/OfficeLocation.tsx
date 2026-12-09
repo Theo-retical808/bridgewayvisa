@@ -94,7 +94,7 @@ export default function OfficeLocation() {
                   Davao Branch Office
                 </h3>
                 <p className="text-zinc-400 text-sm md:text-base leading-relaxed mb-4">
-                  Room 312, 3rd Floor, Central Plaza-I Building, J.P. Laurel Avenue, Davao City, Philippines.
+                  Room 312, 3rd Floor, Central Plaza 1 Building, J.P. Laurel Avenue, Davao City, Philippines, 8000
                 </p>
               </div>
             </div>
