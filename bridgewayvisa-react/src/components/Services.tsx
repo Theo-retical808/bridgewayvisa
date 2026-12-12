@@ -7,6 +7,7 @@ const services = [
   { id: 'postgrad', title: 'POST GRADUATION WORK VISA', content: 'This visa is granted to international students who have completed studies at a recognized institution. It allows them to work for a set period.' },
   { id: 'residency', title: 'RESIDENCY & CITIZENSHIP', content: 'Our Residency and Citizenship program offers a step-by-step solution for individuals to obtain legal residency and eventually full citizenship.' },
   { id: 'digital-nomad', title: 'DIGITAL NOMAD VISA', content: 'A Digital Nomad Visa is a type of visa that allows Filipinos to live in another country while working remotely for clients or companies based outside that country. To qualify, you must have a valid Philippine passport, a stable online job or freelance work, and a consistent monthly income.' },
+  { id: 'other', heading: 'And More', title: 'OTHER VISA SERVICES', content: 'We are also offering other special visa services such as Fiancé Visa, Spousal Visa, Super Visa and other related and applicable visa applications to your target country of destination.' },
 ]
 
 export default function Services() {
@@ -23,28 +24,37 @@ export default function Services() {
 
         <div className="space-y-4">
           {services.map((service) => (
-            <div key={service.id} className="border border-zinc-900 rounded-xl overflow-hidden shadow-xl">
-              <button
-                type="button"
-                onClick={() => toggle(service.id)}
-                className="w-full flex justify-between items-center px-6 py-5 bg-zinc-900 hover:bg-zinc-800 transition font-semibold text-white text-lg cursor-pointer border-l-4 border-l-red-700"
-              >
-                <span>{service.title}</span>
-                <svg
-                  className={`w-5 h-5 text-zinc-400 transition-transform duration-300 ${openId === service.id ? 'rotate-180' : ''}`}
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
+            <div key={service.id}>
+              {'heading' in service && (
+                <p className="mb-4 flex items-center gap-4 text-xs font-medium uppercase tracking-widest text-zinc-500">
+                  <span className="h-px flex-1 bg-zinc-800" />
+                  {service.heading}
+                  <span className="h-px flex-1 bg-zinc-800" />
+                </p>
+              )}
+              <div className="border border-zinc-900 rounded-xl overflow-hidden shadow-xl">
+                <button
+                  type="button"
+                  onClick={() => toggle(service.id)}
+                  className="w-full flex justify-between items-center px-6 py-5 bg-zinc-900 hover:bg-zinc-800 transition font-semibold text-white text-lg cursor-pointer border-l-4 border-l-red-700"
                 >
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                </svg>
-              </button>
-              <div
-                className="accordion-content bg-zinc-900/40 text-zinc-300 transition-all duration-300 overflow-hidden"
-                style={{ maxHeight: openId === service.id ? '200px' : '0px' }}
-              >
-                <div className="px-6 py-8 border-t border-zinc-900">
-                  <p className="leading-relaxed text-sm">{service.content}</p>
+                  <span>{service.title}</span>
+                  <svg
+                    className={`w-5 h-5 text-zinc-400 transition-transform duration-300 ${openId === service.id ? 'rotate-180' : ''}`}
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div
+                  className="accordion-content bg-zinc-900/40 text-zinc-300 transition-all duration-300 overflow-hidden"
+                  style={{ maxHeight: openId === service.id ? '200px' : '0px' }}
+                >
+                  <div className="px-6 py-8 border-t border-zinc-900">
+                    <p className="leading-relaxed text-sm">{service.content}</p>
+                  </div>
                 </div>
               </div>
             </div>

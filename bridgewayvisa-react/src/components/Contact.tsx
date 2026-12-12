@@ -8,6 +8,7 @@ const locations = {
       "https://www.google.com/maps?q=MC+Premiere+Building,+Balintawak,+EDSA,+Quezon+City&output=embed&z=16",
     fbLink:
       "https://www.facebook.com/people/Bridgeway-Visa-Travel-Corporation/61570211881355/",
+    landline: "(02) 8681 4497",
   },
   cebu: {
     address:
@@ -15,6 +16,7 @@ const locations = {
     mapSrc:
       "https://www.google.com/maps?q=Copenhagen+East+Residences,+A.C.+Cortes+Avenue,+Mandaue+City&output=embed&z=16",
     fbLink: "https://www.facebook.com/share/16uLpWc4GJ/?mibextid=wwXIfr",
+    landline: "(32) 1012 1550",
   },
   davao: {
     address:
@@ -23,6 +25,7 @@ const locations = {
       "https://www.google.com/maps?q=Central+Plaza+1+Building,+J.P.+Laurel+Avenue,+Davao+City&output=embed&z=16",
     fbLink:
       "https://www.facebook.com/people/Bridgeway-Visa-Travel-Corporation/61570211881355/",
+    landline: "(82) 296 1558",
   },
 };
 
@@ -157,7 +160,7 @@ export default function Contact() {
                     <span className="block font-bold text-zinc-400 uppercase text-xs tracking-widest mb-1">
                       Landline
                     </span>
-                    <p className="text-zinc-200 text-sm">(02) 8681 4497</p>
+                    <p className="text-zinc-200 text-sm">{loc.landline}</p>
                   </div>
                 </div>
               </div>
